@@ -1,0 +1,8 @@
+---
+Language: Cpp
+BasedOnStyle: google
+AccessModifierOffset: -4
+IndentWidth: 4
+BreakBeforeBinaryOperators: All
+ColumnLimit: 120
+...
