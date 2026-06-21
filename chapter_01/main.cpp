@@ -5,8 +5,13 @@
 #include <thread>
 #include <vector>
 
-const int MaxCount = 150'000;
+const int MaxCount = 1'500'000;
+
+#ifdef _WIN32
+const int ThreadCount = 16;
+#else
 const int ThreadCount = 4;
+#endif
 
 bool isPrimeNumber(int number) {
     if (number == 1) {
